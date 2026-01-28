@@ -1,0 +1,5 @@
+{
+  "name": "Social_Media_Agent",
+  "description": "Agent IA créatif pour générer images et vidéos de produits via Gemini & Veo.",
+  "requestFramePermissions": []
+}
